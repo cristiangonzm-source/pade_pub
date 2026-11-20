@@ -14,3 +14,4 @@ Voz generada con IA.
 **TikTok · título:** Qué hacer cuando te pegan fuerte en pádel
 **TikTok · texto:** ¿Qué haces cuando te pegan fuerte? 🎾 4 trucos de entrenador: pala delante sin armar, mírale el cuerpo, bola lenta al cuerpo y globo sin prisas. Mándaselo a tu compañero 👇 #padel #tacticapadel #consejospadel #padeltips #padelespaña
 **Portada:** ~1,6 s (el rival pega y la bola te pasa: «TARDE» + «¿Qué haces cuando te pegan fuerte?»).
+**Programación (viernes 2026-11-20, «esta tarde»):** YouTube 21:00 · Instagram 21:05 · TikTok 21:10 · Facebook 21:15. IA marcada (YouTube, Instagram, TikTok). Música hecha con código (no IA).
