@@ -1,19 +1,59 @@
 # Reel 32 · La bandeja es para quedarte en la red
-**Título (YouTube Shorts):** La bandeja NO es para ganar el punto 🎾 3 trucos de entrenador
-**Descripción (YouTube / Instagram):** ¿Te hacen un globo, pegas la bandeja con todo… y acabas fuera de la red? 🎾
-La bandeja no es para ganar el punto: es para quedarte en la red. En diez partidos del World Padel Tour 2023 (hombres), la bandeja ganó 19 puntos; el remate, 122.
-3 trucos de entrenador:
-1️⃣ Atrás: gírate en cuanto sube el globo y vete atrás más de lo que crees; si la pegas por delante, el propio golpe te devuelve a la red.
-2️⃣ Despacio: si va fuerte, te vuelve antes de llegar junto a tu compañero.
+
+Vídeo: `32-bandeja.mp4` (1080×1920, 78,7 s, −15 LUFS). Portada en el segundo 4,8 (la bola te vuelve a los pies: «A TUS PIES» y el titular).
+Marca de IA en todas las redes. Fuentes: Martín-Miguel et al. (2024), LTA Padel, The Padel School, Padel Pro Shop.
+
+## YouTube Shorts — 22:20
+**Título (61):** Bandeja en pádel: no es para ganar el punto, es para la red 🎾
+
+**Descripción:**
+¿Te hacen un globo, pegas la bandeja con todo… y te la devuelven a los pies? 🎾
+La bandeja no es para ganar el punto: es para quedarte en la red. En diez partidos profesionales, la bandeja ganó 19 puntos y el remate, 122.
+1️⃣ Atrás: gírate en cuanto sube el globo y pégale por delante.
+2️⃣ Despacio: si va fuerte, la bola vuelve antes que tú.
 3️⃣ Esquina: el cristal la frena y al rival le toca levantarla.
-Error típico: tener miedo a dejarla botar. Si no llegas, déjala caer y pégale cómodo.
-¿Tú haces la bandeja para quedarte o para ganar? 👇 Mándaselo a tu compañero.
-Fuentes: Martín-Miguel et al. (2024), LTA Padel, The Padel School, Padel Pro Shop.
-Voz generada con IA. Música hecha con código.
-**Instagram (5 etiquetas):** #padel #bandeja #consejospadel #tecnicapadel #padelespaña
-**YouTube (etiquetas):** pádel, bandeja, bandeja pádel, cómo hacer la bandeja, trucos pádel, consejos pádel, técnica pádel, #shorts
-**TikTok · título:** Pádel: ¿la bandeja es para ganar el punto?
-**TikTok · texto:** La bandeja no es para ganar el punto: es para quedarte en la red. 3 trucos de entrenador 🎾 ¿Tú la pegas para quedarte o para ganar? 👇 #padel #bandeja #consejospadel #tecnicapadel #padelespaña
-**Portada:** segundo 4,6 (la bola te pasa: «FUERA DE LA RED»).
-**Variable que se prueba:** gancho visual del reel 04 (perfil + órbita con la bola + trayectoria roja en directo). Funciona si el % que se salta en 3 s baja del 30 % (mediana de los 8 anteriores ≈ 35-36 %).
-**Estado:** vídeo final con voz (78,6 s, 1080×1920, −15 LUFS). Marcar contenido generado por IA en las tres redes. Sin programar.
+Si no llegas, déjala botar y pégale cómodo.
+¿Tú haces la bandeja para quedarte en la red o para ganar el punto? 👇
+Voz generada con IA; música hecha con código.
+#padel #bandeja #shorts
+
+**Etiquetas:** pádel, bandeja pádel, cómo hacer la bandeja, bandeja vs remate, técnica pádel, táctica pádel, subir a la red pádel, consejos pádel, shorts
+Categoría SPORTS · no hecho para niños · isAiGeneratedContent: true
+
+## TikTok — 20:50
+**Título:** Bandeja en pádel: ¿para ganar o para quedarte?
+
+**Texto:** Pegas la bandeja con todo y te la devuelven a los pies 🎾 La bandeja no es para ganar el punto: es para quedarte en la red. Mándaselo a tu compañero 👇 #padel #bandeja #tecnicapadel #tacticapadel #betapadellab
+
+Portada 4.800 ms · isAigc: true
+
+## Instagram (Reel) — 21:35
+¿Te hacen un globo, pegas la bandeja con todo… y te la devuelven a los pies? 🎾
+
+La bandeja no es para ganar el punto: es para quedarte en la RED.
+En 10 partidos profesionales, la bandeja ganó 19 puntos; el remate, 122.
+
+Las 3 claves:
+1️⃣ Atrás: gírate pronto y pégale por delante
+2️⃣ Despacio: si va fuerte, vuelve antes que tú
+3️⃣ Esquina: el cristal la frena
+
+Si no llegas, déjala botar y pégale cómodo.
+
+Guárdalo para el próximo globo.
+📩 Mándaselo a tu compañero y dime: ¿tú haces la bandeja para quedarte o para ganar?
+
+Voz generada con IA; música hecha con código.
+
+#padel #bandeja #tecnicapadel #tacticapadel #betapadellab
+
+Portada 4.800 ms · isAiGenerated: true
+
+## Facebook (Reel) — 23:05
+**Título:** La bandeja no es para ganar el punto
+
+**Texto:** el de Instagram, sin «Guárdalo» y con 3 etiquetas (#padel #bandeja #tecnicapadel).
+
+## Por qué así
+- Patrón de los más compartidos (04 saque, 11 cuerda, 05 globo): situación que te pasa + vuelta «no es para X, es para Y» + una cifra + 3 claves cortas + «Mándaselo a tu compañero y dime: ¿X o Y?» + 5 hashtags con #betapadellab. Detalle en `padel_priv/docs/analisis_publicaciones_2026-11-26.md`.
+- Variable que se prueba: el gancho visual del reel 04 (perfil + órbita con la bola + trayectoria roja en directo). Funciona si en Instagram el % que se salta en 3 s baja de 30 %.
