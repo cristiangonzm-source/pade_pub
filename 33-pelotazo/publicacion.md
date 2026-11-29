@@ -1,6 +1,6 @@
 # Reel 33 · Pelotazo en la red: no mires a tu compañero
 
-Vídeo: `33-pelotazo.mp4` (render del servidor): 1080×1920, 30 fps, 2.240 fotogramas, 74,7 s, −15,2 LUFS, sin negros.
+Vídeo: `33-pelotazo.mp4` (render del visor del usuario + `mix.wav`): 1080×1920, 30 fps, 2.268 fotogramas, 75,6 s, −15,3 LUFS, sin negros. Voz con preguntas que suben (gancho_b, cierre_d).
 Portada: 3.600 ms (la bola pasa rozando la cara, rótulo «MIRANDO ATRÁS»). Marca de IA en las tres redes.
 Fuentes: Aiello et al. (2026, Eye: 583 jugadores, 1 de cada 10 se ha dado en el ojo; de esos, 1 de cada 10 operado), Sportlife con Elisabet Amatriain y Sanyo Gutiérrez («¡mira al rival!»), LTA Padel, The Padel School.
 Variable en prueba: tema de lesión/seguridad (primero del canal) + pausa para comentar a mitad.
@@ -49,4 +49,4 @@ Voz y música generadas con IA.
 short · SPORTS · no hecho para niños · isAiGeneratedContent: true
 
 ## Horas
-Sin programar (lo decide el usuario con el prompt de publicar).
+Programado el 2026-11-29 a las 21:25 (Europe/Madrid) en las tres redes (domingo 21 h = mejor hora de Metricool en las tres). IDs Metricool: Instagram 446778214, TikTok 446778241, YouTube 446778264.
