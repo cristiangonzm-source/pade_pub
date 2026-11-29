@@ -24,7 +24,7 @@ Las 3 claves:
 3️⃣ Si va fuerte, no armes: bloquea
 
 🔖 Guárdalo para el próximo partido.
-📩 Mándaselo a tu compañero y dime: cuando él juega atrás, ¿le miras a él o al rival?
+📩 Mándaselo a tu compañero y dime: cuando él juega atrás, ¿tú también te giras a mirarle?
 
 Voz y música generadas con IA.
 
@@ -41,7 +41,7 @@ No es mala suerte: estabas mirando a tu compañero. De casi 600 jugadores, 1 de 
 1️⃣ Cuando tu compañero juega atrás, no te gires: mira al rival.
 2️⃣ Pala delante de la cara, a la altura del pecho.
 3️⃣ Si te la tiran fuerte, no armes el brazo: bloquea.
-¿Tú le miras a él o al rival? 👇
+Cuando tu compañero juega atrás, ¿también te giras a mirarle? 👇
 Voz y música generadas con IA.
 #padel #shorts
 
