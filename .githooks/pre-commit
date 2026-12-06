@@ -1,0 +1,3 @@
+#!/bin/sh
+# Bloquea MP4 de episodios no confirmados como publicados (repo PÚBLICO). Activar una vez: git config core.hooksPath .githooks
+exec python3 "$(dirname "$0")/guardia_publica.py" hook .

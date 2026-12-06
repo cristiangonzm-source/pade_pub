@@ -1,0 +1,19 @@
+name: guardia-mp4
+on:
+  push:
+  pull_request:
+jobs:
+  guardia:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: MP4 nuevos solo de episodios confirmados en publicados.json
+        run: |
+          python3 - <<'PY'
+          import json,re,subprocess,sys
+          ok=set(json.load(open('publicados.json'))['episodios'])
+          d=subprocess.run(['git','diff','--name-only','--diff-filter=AM','HEAD~1','HEAD'],capture_output=True,text=True).stdout.split()
+          mal=[n for n in d if n.lower().endswith('.mp4') and (re.match(r'(\d+)-',n) and re.match(r'(\d+)-',n).group(1).zfill(2) not in ok)]
+          if mal: sys.exit('MP4 inéditos en repo público:\n  '+'\n  '.join(mal))
+          PY
