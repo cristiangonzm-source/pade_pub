@@ -53,3 +53,5 @@ short · SPORTS · no hecho para niños · isAiGeneratedContent: true
 ## Horas
 Domingo 20/12/2026 (Europe/Madrid), según `getBestTimeToPostByNetwork` de hoy (YouTube y TikTok: pico a las 18 h y bajando; Instagram: casi plano de 18 a 22 h, 20 h ≈ 21 h; el usuario pide no pasar de las 21-22 h):
 YouTube 18:35 · TikTok 18:50 · Instagram 20:10.
+
+IDs Metricool (Padel, 7628354): YouTube 477230125 · TikTok 477230301 · Instagram 477230389. Pendiente: confirmar que se publicaron y añadir 44 a publicados.json; lecturas a 24 h, 72 h y 7 días.
