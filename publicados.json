@@ -16,7 +16,16 @@
   "26",
   "32",
   "33",
-  "36"
+  "36",
+  "44"
  ],
- "nota": "Solo una persona añade un episodio aquí al confirmar que está publicado de verdad."
+ "nota": "Solo una persona añade un episodio aquí al confirmar que está publicado de verdad.",
+ "enlaces": {
+  "44": {
+   "youtube": "https://www.youtube.com/shorts/u2AyWnYFoX8",
+   "tiktok": "https://www.tiktok.com/@betapadellab/video/7721445105273523478",
+   "instagram": "https://www.instagram.com/reel/DhLn1hWKjVu/",
+   "fecha": "2026-12-20"
+  }
+ }
 }
