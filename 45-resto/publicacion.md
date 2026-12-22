@@ -51,3 +51,5 @@ short · SPORTS · no hecho para niños · isAiGeneratedContent: true
 ## Horas
 Martes 22/12/2026 (Europe/Madrid), según `getBestTimeToPostByNetwork` de hoy: YouTube, máximo del día a las 16 h; TikTok, la mejor que queda es las 18 h; Instagram, máximo a las 21 h, casi igual que las 20 h.
 YouTube 16:05 · TikTok 18:05 · Instagram 20:50.
+
+IDs Metricool (Padel, 7628354): YouTube 480141540 · TikTok 480141605 · Instagram 480141662. Programado el 22/12 a las 11:08. Pendiente: confirmar que se publicaron y añadir 45 a publicados.json; lecturas el 23/12, 25/12 y 29/12.
