@@ -1,7 +1,7 @@
 # Reel 50 · La reja, aposta
 
 Vídeo: `50-reja-aposta.mp4`, 1080×1920, 30 fps. Voz de Álvaro (ElevenLabs v3, una toma). Música por código. Marca de IA en las tres redes. Portada a 3.500 ms («¿o a la reja?»).
-Variable en prueba: la voz nueva (Álvaro, con emoción). Estudio citado: Sánchez-Alcaraz y otros, DOI 10.1177/17479541221093765.
+Variable en prueba: la voz nueva (Álvaro). Estudio citado: Sánchez-Alcaraz y otros, DOI 10.1177/17479541221093765.
 
 ## TikTok
 **Título:** Pádel: esta volea, ¿al hueco o a la reja?
@@ -46,3 +46,8 @@ Voz y música generadas con IA.
 
 **Etiquetas:** volea a la reja pádel, reja pádel, malla pádel, volea pádel, volea cruzada pádel, técnica pádel, consejos pádel, trucos pádel, shorts
 short · SPORTS · no hecho para niños · isAiGeneratedContent: true
+
+## Horas
+Viernes 25/12/2026 (Europe/Madrid), según `getBestTimeToPostByNetwork`: YouTube 16:00 · Instagram 17:00 · TikTok 18:00.
+
+IDs Metricool (7628354): YouTube 484718971 · Instagram 484719044 · TikTok 484719130. Programado el 24/12 a las 20:47. Pendiente: confirmar que se publicaron y añadir 50 a publicados.json; lecturas el 26/12, 28/12 y 1/1.
