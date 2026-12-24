@@ -20,8 +20,6 @@ Los 3 trucos:
 2️⃣ Gira los hombros hacia la reja y pégale por delante. La muñeca, quieta.
 3️⃣ Córtala por debajo, sin fuerza. Con que bote a un metro de la reja, la toca sola.
 
-⚠️ Si la toca sin botar, punto para ellos.
-
 🔖 Guárdalo y pruébala en tu próximo partido.
 👇 ¿Tú adónde la tirabas: al hueco, o a la reja?
 📩 Mándaselo al compañero que siempre tira la volea al fondo.
