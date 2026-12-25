@@ -50,4 +50,9 @@ short · SPORTS · no hecho para niños · isAiGeneratedContent: true
 ## Horas
 Viernes 25/12/2026 (Europe/Madrid), según `getBestTimeToPostByNetwork`: YouTube 16:00 · Instagram 17:00 · TikTok 18:00.
 
-IDs Metricool (7628354): YouTube 484718971 · Instagram 484719044 · TikTok 484719130. Programado el 24/12 a las 20:47. Pendiente: confirmar que se publicaron y añadir 50 a publicados.json; lecturas el 26/12, 28/12 y 1/1.
+IDs Metricool (7628354): YouTube 484718971 · Instagram 484719044 · TikTok 484719130. Programado el 24/12 a las 20:47. Publicado en las tres redes el 25/12, comprobado en Metricool:
+- YouTube: https://www.youtube.com/shorts/rjxcamItRYg
+- Instagram: https://www.instagram.com/reel/DhYLDNnhEnw/
+- TikTok: https://www.tiktok.com/@betapadellab/video/7723289522259184918
+
+Pendiente: añadir 50 a publicados.json (lo hace una persona); lecturas el 26/12, 28/12 y 1/1.
